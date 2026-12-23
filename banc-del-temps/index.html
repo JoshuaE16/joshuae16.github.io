@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Banc del Temps, por Joshua Mafla</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Una plataforma para intercambiar servicios entre vecinos donde se paga con horas, no con dinero. Proyecto final de DAW, con React y Django.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://joshuae16.github.io/banc-del-temps/"><meta property="og:title" content="Banc del Temps, por Joshua Mafla"><meta property="og:description" content="Una plataforma para intercambiar servicios entre vecinos donde se paga con horas, no con dinero."><meta property="og:image" content="https://joshuae16.github.io/img/banc-tablero.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../proyecto.css">
+</head><body>
+<header><div class="in"><a class="home" href="../">Joshua Mafla</a><a class="all" href="../#proyectos" data-i="all">Todos los proyectos</a><div class="lang" id="lang" role="group" aria-label="Idioma / Language"><button type="button" lang="es" aria-label="Español">ES</button><button type="button" lang="ca" aria-label="Català">CA</button><button type="button" lang="en" aria-label="English">EN</button></div></div></header>
+<main>
+<div class="in"><div class="top"><div><h1>Banc del Temps</h1><p data-i="lead">Una plataforma para intercambiar servicios entre vecinos donde se paga con horas, no con dinero.</p></div>
+<dl><div><dt data-i="f1">Qué es</dt><dd data-i="f1b">Proyecto final de grado (DAW)</dd></div><div><dt data-i="f2">Equipo</dt><dd data-i="f2b">Tres personas</dd></div><div><dt data-i="f3">Fechas</dt><dd data-i="f3b">Abril y mayo de 2026</dd></div><div><dt data-i="f4">Tecnologías</dt><dd>React, Python, Django REST Framework, PostgreSQL</dd></div><div><dt data-i="f5">Código</dt><dd><a href="https://github.com/JoshuaE16/Banc_del_Temps" data-i="f5b">Ver el repositorio</a></dd></div></dl></div>
+<figure class="shot"><img src="../img/banc-tablero.jpg" width="1600" height="1000" data-a="i1" alt="Tablero de anuncios con buscador, filtros y el saldo de 10 horas en el menú. Datos de ejemplo."></figure></div>
+<section class="in"><h2 data-i="h2">Una hora vale lo mismo para todos</h2><ul class="rules"><li data-i="r1"><strong>Empiezas con 10 horas</strong>Es el saldo que recibe cada persona al registrarse, para poder participar desde el primer día.</li><li data-i="r2"><strong>Ofreces o buscas</strong>Publicas un anuncio con lo que sabes hacer o con lo que necesitas, y cuántas horas lleva.</li><li data-i="r3"><strong>El tiempo cambia de manos</strong>Al aceptar un anuncio, las horas pasan de un saldo al otro y el intercambio queda en el historial.</li></ul></section>
+<section class="in" style="padding-top:0"><h2 data-i="h3">Mi parte</h2>
+<article class="part"><div><h3 data-i="a">La base de datos</h3><p data-i="a1">Escribí siete de las diez tablas: las que guardan quién eres, qué ofreces y cuántas horas se mueven.</p><p data-i="a2">La cuenta y el perfil van separados: el usuario y la contraseña van por un lado, y los datos personales y el saldo, por otro.</p></div><ul class="tables shot"><li data-i="t1"><b>Usuario</b>Correo, contraseña y rol</li><li data-i="t2"><b>Perfil</b>Datos personales y saldo</li><li data-i="t3"><b>Anuncio</b>Ofrezco o busco, y horas</li><li data-i="t4"><b>Categoría</b>Música, cocina, idiomas…</li><li data-i="t5"><b>Transacción</b>Horas que cambian de manos</li><li data-i="t6"><b>Favorito</b>Une a un usuario con un anuncio</li><li data-i="t7"><b>Token</b>La sesión iniciada</li></ul></article>
+<article class="part"><div><h3 data-i="b">Registro e inicio de sesión</h3><p data-i="bb">Los hice de punta a punta, del formulario en React a la API en Django.</p><p data-i="bbb">El registro avisa del error al salir de cada campo, sin esperar al final, y comprueba que seas mayor de edad. Las contraseñas se guardan con hash, nunca en texto plano.</p></div><figure class="shot"><img src="../img/banc-registro.jpg" width="852" height="912" data-a="i2" alt="Formulario de registro con avisos en rojo bajo el correo y la contraseña" loading=lazy></figure></article>
+<article class="part"><div><h3 data-i="c">Favoritos</h3><p data-i="c1">Una estrella en cada anuncio lo guarda, y una página propia los reúne todos. Si la quitas, el anuncio desaparece de la lista al momento.</p><p data-i="c2">La API comprueba que un anuncio no se guarde dos veces.</p></div><figure class="shot"><img src="../img/banc-favoritos.jpg" width="1400" height="648" data-a="i3" alt="Página de favoritos con tres anuncios guardados" loading=lazy></figure></article>
+<article class="part"><div><h3 data-i="d">Menú adaptable</h3><p data-i="d1">El menú cambia según hayas iniciado sesión o no: con sesión muestra tu saldo, tu perfil y el botón de publicar.</p><p data-i="d2">En móvil se reordena en varias filas para que todo quede a mano.</p></div><figure class="shot phone"><img src="../img/banc-movil.jpg" width="750" height="1280" data-a="i4" alt="La página de favoritos en un móvil, con el menú en varias filas" loading=lazy></figure></article></section>
+<section class="band"><div class="in"><h2 data-i="h4">El reto: no pisarnos el código</h2><p data-i="g1">Era nuestro primer proyecto grande en grupo. Nos organizamos con una rama por función y pull requests, y aprendimos a resolver los conflictos juntos.</p><p data-i="g2" style="margin-top:14px">Estas son mis ramas. Los puntos son las pull requests que se integraron en el proyecto, y los números llevan al código de cada una.</p>
+<div class="git"><div class="days"><span class="d"><span data-i="d0">21 abr.</span><span data-i="dz">17 may.</span></span></div><ol>
+<li><span><b>models</b><span data-i="b1">Base de datos</span></span><div class="lane" aria-hidden="true"><i style="--a:0.0%;--b:19.2%"></i><b style="--x:0.0%"></b><b style="--x:3.8%"></b><b style="--x:19.2%"></b></div><div class="prs"><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/17" aria-label="Pull request 17">#17</a><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/18" aria-label="Pull request 18">#18</a><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/19" aria-label="Pull request 19">#19</a></div></li>
+<li><span><b>feat/login-be</b><span data-i="b2">Inicio de sesión, servidor</span></span><div class="lane" aria-hidden="true"><i style="--a:19.2%;--b:19.2%"></i><b style="--x:19.2%"></b></div><div class="prs"><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/20" aria-label="Pull request 20">#20</a></div></li>
+<li><span><b>feat/login-fe</b><span data-i="b3">Registro e inicio, pantalla</span></span><div class="lane" aria-hidden="true"><i style="--a:30.8%;--b:46.2%"></i><b style="--x:30.8%"></b><b style="--x:46.2%"></b></div><div class="prs"><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/24" aria-label="Pull request 24">#24</a><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/25" aria-label="Pull request 25">#25</a></div></li>
+<li><span><b>feat/favoritos</b><span data-i="b4">Favoritos y menú</span></span><div class="lane" aria-hidden="true"><i style="--a:73.1%;--b:80.8%"></i><b style="--x:73.1%"></b><b style="--x:76.9%"></b><b style="--x:80.8%"></b><b style="--x:80.8%"></b></div><div class="prs"><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/42" aria-label="Pull request 42">#42</a><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/45" aria-label="Pull request 45">#45</a><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/48" aria-label="Pull request 48">#48</a><a href="https://github.com/JoshuaE16/Banc_del_Temps/pull/49" aria-label="Pull request 49">#49</a></div></li>
+</ol></div></div></section>
+</main>
+<footer class="next" style="--n:#f5dd35"><div class="in"><div><p data-i="nx">Siguiente proyecto</p><a class="big" href="../#p2" data-i="nxt">Breaking Bad, guía de un fan</a></div><a class="back" href="../#proyectos" data-i="all">Todos los proyectos</a></div></footer>
+<script>{
+/* El español está en el HTML; aquí van el catalán y el inglés */
+const T={es:{title:document.title},
+ca:{"all": "Tots els projectes",
+"lead": "Una plataforma per intercanviar serveis entre veïns on es paga amb hores, no amb diners.",
+"f1": "Què és",
+"f1b": "Projecte final de grau (DAW)",
+"f2": "Equip",
+"f2b": "Tres persones",
+"f3": "Dates",
+"f3b": "Abril i maig de 2026",
+"f4": "Tecnologies",
+"f5": "Codi",
+"f5b": "Veure el repositori",
+"i1": "Tauler d’anuncis amb cercador, filtres i el saldo de 10 hores al menú. Dades d’exemple.",
+"h2": "Una hora val el mateix per a tothom",
+"r1": "<strong>Comences amb 10 hores</strong>És el saldo que rep cada persona en registrar-se, per poder participar des del primer dia.",
+"r2": "<strong>Ofereixes o busques</strong>Publiques un anunci amb el que saps fer o amb el que necessites, i quantes hores porta.",
+"r3": "<strong>El temps canvia de mans</strong>En acceptar un anunci, les hores passen d’un saldo a l’altre i l’intercanvi queda a l’historial.",
+"h3": "La meva part",
+"a": "La base de dades",
+"a1": "Vaig escriure set de les deu taules: les que guarden qui ets, què ofereixes i quantes hores es mouen.",
+"a2": "El compte i el perfil van separats: l’usuari i la contrasenya van per una banda, i les dades personals i el saldo, per l’altra.",
+"t1": "<b>Usuari</b>Correu, contrasenya i rol",
+"t2": "<b>Perfil</b>Dades personals i saldo",
+"t3": "<b>Anunci</b>Ofereixo o busco, i hores",
+"t4": "<b>Categoria</b>Música, cuina, idiomes…",
+"t5": "<b>Transacció</b>Hores que canvien de mans",
+"t6": "<b>Favorit</b>Uneix un usuari amb un anunci",
+"t7": "<b>Token</b>La sessió iniciada",
+"b": "Registre i inici de sessió",
+"bb": "Els vaig fer de punta a punta, del formulari en React a l’API en Django.",
+"bbb": "El registre avisa de l’error en sortir de cada camp, sense esperar al final, i comprova que siguis major d’edat. Les contrasenyes es guarden amb hash, mai en text pla.",
+"i2": "Formulari de registre amb avisos en vermell sota el correu i la contrasenya",
+"c": "Preferits",
+"c1": "Una estrella a cada anunci el desa, i una pàgina pròpia els reuneix tots. Si la treus, l’anunci desapareix de la llista a l’instant.",
+"c2": "L’API comprova que un anunci no es desi dues vegades.",
+"i3": "Pàgina de preferits amb tres anuncis desats",
+"d": "Menú adaptable",
+"d1": "El menú canvia segons si has iniciat sessió o no: amb sessió mostra el teu saldo, el teu perfil i el botó de publicar.",
+"d2": "Al mòbil es reordena en diverses files perquè tot quedi a mà.",
+"i4": "La pàgina de preferits en un mòbil, amb el menú en diverses files",
+"h4": "El repte: no trepitjar-nos el codi",
+"g1": "Era el nostre primer projecte gran en grup. Ens vam organitzar amb una branca per funció i pull requests, i vam aprendre a resoldre els conflictes junts.",
+"g2": "Aquestes són les meves branques. Els punts són les pull requests que es van integrar al projecte, i els números porten al codi de cadascuna.",
+"b1": "Base de dades",
+"b2": "Inici de sessió, servidor",
+"b3": "Registre i inici, pantalla",
+"b4": "Preferits i menú",
+"d0": "21 abr.",
+"dz": "17 maig",
+"nx": "Projecte següent",
+"nxt": "Breaking Bad, guia d’un fan",
+"title": "Banc del Temps, per Joshua Mafla"},
+en:{"all": "All projects",
+"lead": "A platform where neighbours exchange services and pay with hours, not money.",
+"f1": "What it is",
+"f1b": "Final degree project (web development)",
+"f2": "Team",
+"f2b": "Three people",
+"f3": "Dates",
+"f3b": "April and May 2026",
+"f4": "Tech",
+"f5": "Code",
+"f5b": "See the repository",
+"i1": "Listings board with search, filters and the 10-hour balance in the menu. Interface in Catalan, sample data.",
+"h2": "An hour is worth the same for everyone",
+"r1": "<strong>You start with 10 hours</strong>Everyone gets this balance when they sign up, so they can take part from day one.",
+"r2": "<strong>You offer or you ask</strong>You post a listing with what you can do or what you need, and how many hours it takes.",
+"r3": "<strong>Time changes hands</strong>When a listing is accepted, the hours move from one balance to the other and the exchange is kept in the history.",
+"h3": "My part",
+"a": "The database",
+"a1": "I wrote seven of the ten tables: the ones that store who you are, what you offer and how many hours move.",
+"a2": "The account and the profile are kept apart: username and password live in one place, personal details and balance in another.",
+"t1": "<b>User</b>Email, password and role",
+"t2": "<b>Profile</b>Personal details and balance",
+"t3": "<b>Listing</b>Offer or request, and hours",
+"t4": "<b>Category</b>Music, cooking, languages…",
+"t5": "<b>Transaction</b>Hours that change hands",
+"t6": "<b>Favourite</b>Links a user to a listing",
+"t7": "<b>Token</b>The open session",
+"b": "Sign-up and login",
+"bb": "I built them end to end, from the React form to the Django API.",
+"bbb": "Sign-up flags a mistake as you leave each field, without waiting until the end, and checks that you are an adult. Passwords are stored hashed, never as plain text.",
+"i2": "Sign-up form with red warnings under the email and password",
+"c": "Favourites",
+"c1": "A star on each listing saves it, and a page of its own gathers them all. Remove the star and the listing leaves the page right away.",
+"c2": "The API makes sure a listing isn’t saved twice.",
+"i3": "Favourites page with three saved listings",
+"d": "Responsive menu",
+"d1": "The menu changes depending on whether you are logged in: if you are, it shows your balance, your profile and the button to post.",
+"d2": "On a phone it rearranges into several rows so everything stays within reach.",
+"i4": "The favourites page on a phone, with the menu in several rows",
+"h4": "The challenge: not overwriting each other’s code",
+"g1": "It was our first big group project. We organised ourselves with one branch per feature and pull requests, and learned to resolve conflicts together.",
+"g2": "These are my branches. The dots are the pull requests merged into the project, and the numbers link to the code of each one.",
+"b1": "Database",
+"b2": "Login, server side",
+"b3": "Sign-up and login, interface",
+"b4": "Favourites and menu",
+"d0": "21 Apr",
+"dz": "17 May",
+"nx": "Next project",
+"nxt": "Breaking Bad, a fan’s guide",
+"title": "Banc del Temps, by Joshua Mafla"}};
+const each=(a,f)=>document.querySelectorAll(`[data-${a}]`).forEach(e=>f(e,e.dataset[a]));
+each('i',(e,k)=>T.es[k]=e.innerHTML);each('a',(e,k)=>T.es[k]=e.alt);
+const speak=l=>{document.documentElement.lang=l;document.title=T[l].title;each('i',(e,k)=>e.innerHTML=T[l][k]);each('a',(e,k)=>e.alt=T[l][k]);
+document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.lang===l))};
+let l0=new URLSearchParams(location.search).get('lang');try{l0=l0||localStorage.getItem('lang')}catch{}
+if(!T[l0]){l0=(navigator.language||'es').slice(0,2);if(!T[l0])l0='en'}speak(l0);
+document.getElementById('lang').addEventListener('click',e=>{const l=e.target.lang;if(!T[l])return;speak(l);try{localStorage.setItem('lang',l)}catch{}});
+}</script></body></html>
