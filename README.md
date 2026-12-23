@@ -18,3 +18,4 @@ python3 -m http.server 8000
 - **Enlace en un idioma concreto:** añade `?lang=ca` o `?lang=en`.
 
 Tipografía Host Grotesk, con licencia OFL (`fonts/OFL.txt`).
+Las fotos de las capturas de Recyclia son de [TrashNet](https://github.com/garythung/trashnet) (Gary Thung y Mindy Yang, licencia MIT).
